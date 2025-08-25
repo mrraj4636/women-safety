@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>add post</title>
+    <link rel="stylesheet" href="/CSS/new.css">
+    <link rel="stylesheet" href="/CSS/nav.css">
+</head>
+
+<body>
+    <%- include('nav.ejs') %>
+        <h1>Add your post here</h1>
+        <form action="/posts" method="post">
+            <input type="text" name="username" placeholder="Enter name"><br><br>
+            <textarea name="message" cols="30" rows="10" placeholder="Message here"></textarea><br><br>
+            <button type="submit">Add</button>
+        </form>
+</body>
+
+</html>

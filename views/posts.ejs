@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/CSS/nav.css">
+    <link rel="stylesheet" href="/CSS/post.css">
+</head>
+
+<body>
+    <%- include('nav.ejs') %>
+        <div class="hed">
+            <h2>see some tips here</h2>
+            <a href="/posts/new" class="addNew">Add Post</a>
+        </div>
+
+
+
+        <% for(post of posts){ %>
+            <div class="post">
+                <div class="post">
+                    <div class="username">
+                        <%= post.username%>
+                    </div>
+                    <div class="createdAt">
+                        <%= post.createdAt.toString().split(" ").slice(1,4).join(" ") %> <%= post.createdAt.toString().split(" ")[4] %></div>
+                        
+                    <div class=" message">
+                            <%= post.message %>
+                    </div>
+                </div>
+
+                <a href=" /posts/<%=post._id %>/edit">edit</a>
+                <form action="/posts/<%= post._id %>?_method=DELETE" method="post">
+                    <button>Delete</button>
+                </form>
+            </div>
+            <hr>
+            <% } %>
+
+</body>
+
+</html>

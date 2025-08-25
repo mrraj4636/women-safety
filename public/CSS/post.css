@@ -1,0 +1,60 @@
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f4f4f4;
+        padding: 20px;
+    }
+
+    .post {
+        background-color: #fff;
+        padding: 15px;
+        margin-bottom: 20px;
+        border-radius: 5px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+    .hed {
+        display: flex;
+        justify-content: space-between;
+        padding: 2vw 0;
+    }
+
+    .addNew {
+        background-color: #ff6600d7;
+        color: #fff;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+        text-decoration: none;
+    }
+
+    .addNew:hover {
+        background-color: #ff6600ff;
+    }
+
+    .username {
+        font-weight: bold;
+        color: #ff6600d7;
+        margin-bottom: 5px;
+        font-size: 21px;
+    }
+
+    .createdAt {
+        font-size: 0.8rem;
+        color: #777;
+    }
+
+    .message {
+        margin-top: 10px;
+        color: #333;
+        font-size: 20px;
+    }
+
+    .post:nth-child(even) {
+        background-color: #f0f0f0;
+    }
+
+    .post:hover {
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }

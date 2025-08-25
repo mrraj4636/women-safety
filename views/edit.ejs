@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>edit post</title>
+    <link rel="stylesheet" href="/CSS/edit.css">
+    <link rel="stylesheet" href="/CSS/nav.css">
+
+</head>
+
+<body>
+    <%- include('nav.ejs') %>
+        <h1>Edit post</h1>
+        <div class="cont">
+            <h2>
+                @ <%= post.username %>
+            </h2>
+
+            <form action="/posts/<%= post._id %>?_method=PUT" method="post">
+                <textarea name="message" cols="30" rows="5"><%= post.message %></textarea>
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+</body>
+
+</html>
